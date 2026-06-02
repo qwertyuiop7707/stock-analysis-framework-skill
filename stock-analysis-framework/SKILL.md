@@ -1,6 +1,16 @@
 ---
 name: stock-analysis-framework
-description: Automatically use this skill for any request that asks to analyze, analyse, evaluate, review, classify, or generate a report for a stock ticker or equity. Trigger on natural-language requests such as "analyze CDNS", "分析 PLTR", "帮我看一下 HOOD", "evaluate this stock", "is this ticker worth buying", "generate a stock report", "historical volatility attribution", "future catalysts", "valuation review", "technical position", "A/B/C/D pool", or "long-term vs swing account". When triggered for a stock ticker, produce both a complete Chinese stock analysis report and a complete English stock analysis report by default. Do not use for unrelated tasks, automated trading, or financial advice.
+description: >
+  Automatically use this skill for any request that asks to analyze, analyse,
+  evaluate, review, classify, or generate a report for a stock ticker or equity.
+  Trigger on natural-language requests such as “analyze CDNS”, “分析 PLTR”,
+  “帮我看一下 HOOD”, “evaluate this stock”, “is this ticker worth buying”,
+  “generate a stock report”, “historical volatility attribution”,
+  “future catalysts”, “valuation review”, “technical position”, “A/B/C/D pool”,
+  or “long-term vs swing account”. When triggered for a stock ticker, produce
+  both a complete Chinese stock analysis report and a complete English stock
+  analysis report by default. Do not use for unrelated tasks, automated trading,
+  or financial advice.
 ---
 
 # Stock Analysis Framework Skill
